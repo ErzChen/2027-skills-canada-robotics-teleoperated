@@ -9,7 +9,7 @@
 task main()
 {
 while(1==1){
-	//Sync wheels to joystick
+	//Sync wheels to joystick(Forward and Backward Movement)
 	if(abs(vexRT[Ch3])>0 || abs(vexRT[Ch2])>0 ){
 	motor[wheel1]=vexRt[Ch3]/2+vexRt[Ch2]/2
 	motor[wheel3]=-vexRT[Ch3]/2-vexRt[Ch2]/2
